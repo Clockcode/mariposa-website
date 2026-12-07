@@ -42,8 +42,8 @@ for(const collection of Object.values(readingCollections)){
   collection.articles.forEach(article=>{article.publishedAt=publicationDates[article.date]||null;});
 }
 readingCollections.news.articles.push(
-  {title:'Josefina Licitra recibe el Sor Juana Inés de la Cruz',source:'EL PAÍS México',date:'3 December 2026',publishedAt:'2026-12-03',type:'Literary awards',language:'Spanish',summary:'Argentina’s Josefina Licitra receives the Sor Juana Prize at the Guadalajara International Book Fair for Crac, her novel about family, memory and grief.',url:'https://elpais.com/mexico/2026-12-03/josefina-licitra-recibe-el-sor-juana-ines-de-la-cruz-los-libros-son-pulmones-de-silencio-en-un-mundo-a-gritos.html',image:'assets/articles/sor-juana.webp',homeHeadline:'Josefina Licitra wins the Sor Juana Prize'},
-  {title:'Hay que decirlo una y otra vez: Ximena Santaolalla',source:'FIL Guadalajara',date:'6 December 2026',publishedAt:'2026-12-06',type:'Author conversation',language:'Spanish',summary:'La escritora mexicana presenta Un jardín al fondo de la noche y conversa con Carmen Aristegui sobre el origen autobiográfico de su novela y el silencio que rodea el abuso infantil.',url:'https://www.fil.com.mx/prensa/boletin.asp?id=3474&ids=1',image:'assets/articles/ximena-santaolalla.webp'},
+  {title:'Josefina Licitra recibe el Sor Juana Inés de la Cruz',source:'EL PAÍS México',date:'3 December 2026',publishedAt:'2026-12-03',type:'Literary awards',language:'Spanish',url:'https://elpais.com/mexico/2026-12-03/josefina-licitra-recibe-el-sor-juana-ines-de-la-cruz-los-libros-son-pulmones-de-silencio-en-un-mundo-a-gritos.html',image:'assets/articles/fil-guadalajara-2024.webp',featured:true},
+  {title:'Hay que decirlo una y otra vez: Ximena Santaolalla',source:'FIL Guadalajara',date:'6 December 2026',publishedAt:'2026-12-06',type:'Author conversation',language:'Spanish',url:'https://www.fil.com.mx/prensa/boletin.asp?id=3474&ids=1',image:'assets/articles/fil-guadalajara-entrance-2024.webp'},
   {title:'Mariana Enriquez, escritora: “El vampiro hoy come dátiles y la bruja está con el sérum”',source:'EL PAÍS',date:'27 October 2026',publishedAt:'2026-10-27',type:'Author interview',language:'Spanish',summary:'The Argentine author discusses Conversación con la oscuridad, the place of horror in ordinary life, and the mark of dictatorship on her writing.',url:'https://elpais.com/cultura/2026-10-27/mariana-enriquez-escritora-el-vampiro-hoy-come-datiles-y-la-bruja-esta-con-el-serum.html'},
   {title:'Núcleo de estudos da USP recebe Leda Maria Martins, referência nos estudos da performance e culturas afro-brasileiras',source:'Jornal da USP',date:'21 October 2026',publishedAt:'2026-10-21',type:'Poetry, memory & culture',language:'Português (Brasil)',summary:'A USP apresenta um encontro com a poeta, dramaturga e ensaísta Leda Maria Martins sobre oralitura, memória e a transmissão de saberes pelas performances.',url:'https://jornal.usp.br/diversidade/nucleo-de-estudos-da-usp-recebe-leda-maria-martins-referencia-nos-estudos-da-performance-e-culturas-afro-brasileiras/'},
   {title:'Isabel Allende wins Spain’s Premio Planeta',source:'The Guardian',date:'17 October 2026',publishedAt:'2026-10-17',type:'Literary awards',language:'English',summary:'Allende receives the award for a sequel to her debut novel.',url:'https://www.theguardian.com/books/2026/oct/17/isabel-allende-wins-premio-planeta-spanish-literary-prize-pseudonym'},
@@ -53,8 +53,8 @@ readingCollections.news.articles.push(
   {title:'Redes sociais ajudam a despertar interesse por livros, diz escritora',source:'Agência Brasil',date:'9 August 2026',publishedAt:'2026-08-09',type:'Author conversation',language:'Português (Brasil)',summary:'Durante a Flipelô, Carla Madeira comenta a circulação dos livros nas redes sociais, o interesse pela leitura e as conversas que nascem nos clubes do livro.',url:'https://agenciabrasil.ebc.com.br/cultura/noticia/2026-08/redes-sociais-ajudam-despertar-interesse-por-livros-diz-escritora'}
 );
 readingCollections.activism.articles.push(
-  {title:'13 Mexican states commit to ensuring foundational learning in primary schools',source:'UNESCO',date:'1 December 2026',publishedAt:'2026-12-01',type:'Children’s literacy · Mexico',language:'English',summary:'UNESCO reports on how 13 Mexican states are working to help children learn to read and write during their first two years of primary school.',url:'https://www.unesco.org/en/articles/13-mexican-states-commit-ensuring-foundational-learning-primary-schools',image:'assets/articles/early-literacy.webp'},
-  {title:'New UN resolution calls for intensified action on literacy',source:'UNESCO',date:'26 November 2026',publishedAt:'2026-11-26',type:'The right to literacy · Global',language:'English',summary:'The UN General Assembly renews its commitment to literacy as a right and calls for steady investment in literacy and lifelong learning.',url:'https://www.unesco.org/en/articles/new-un-resolution-calls-intensified-action-literacy',image:'assets/articles/literacy-for-life.webp'},
+  {title:'13 Mexican states commit to ensuring foundational learning in primary schools',source:'UNESCO',date:'1 December 2026',publishedAt:'2026-12-01',type:'Children’s literacy · Mexico',language:'English',url:'https://www.unesco.org/en/articles/13-mexican-states-commit-ensuring-foundational-learning-primary-schools',image:'assets/articles/acuexcomatl-reading-room.webp'},
+  {title:'New UN resolution calls for intensified action on literacy',source:'UNESCO',date:'26 November 2026',publishedAt:'2026-11-26',type:'The right to literacy · Global',language:'English',url:'https://www.unesco.org/en/articles/new-un-resolution-calls-intensified-action-literacy',image:'assets/articles/mexico-library-fondo-mexico.webp'},
   {title:'Avanços, limites e desafios das políticas de alfabetização no Brasil são tema de evento',source:'Jornal da USP',date:'13 October 2026',publishedAt:'2026-10-13',type:'Literacy policy · Brazil',language:'Português (Brasil)',summary:'A reportagem apresenta um debate sobre o Compromisso Nacional Criança Alfabetizada, com foco em metas de aprendizagem, desigualdades e continuidade das políticas públicas.',url:'https://jornal.usp.br/campus-ribeirao-preto/avancos-limites-e-desafios-das-politicas-de-alfabetizacao-no-brasil-sao-tema-de-evento/'},
   {title:'Garantizar el aprendizaje de la lectura y la escritura: confianza y seguridad para niñas y niños',source:'UNESCO',date:'1 October 2026',publishedAt:'2026-10-01',type:'Children’s literacy · Mexico',language:'Spanish',summary:'Stories from Yucatán show how support for teachers and early literacy can help children build reading skills and confidence at school.',url:'https://www.unesco.org/es/articles/garantizar-el-aprendizaje-de-la-lectura-y-la-escritura-confianza-y-seguridad-para-ninas-y-ninos'},
   {title:'Papel da Educação Infantil no processo de alfabetização é tema de conferência',source:'Jornal da USP',date:'15 September 2026',publishedAt:'2026-09-15',type:'Early childhood literacy · Brazil',language:'Português (Brasil)',summary:'Um debate sobre como a Educação Infantil pode apoiar a leitura e a escrita, considerando políticas públicas e desigualdades nas oportunidades de aprendizagem.',url:'https://jornal.usp.br/campus-ribeirao-preto/papel-da-educacao-infantil-no-processo-de-alfabetizacao-e-tema-de-conferencia/'},
@@ -79,26 +79,59 @@ for(const collection of Object.values(readingCollections)){
   collection.articles.sort((a,b)=>(b.publishedAt||'').localeCompare(a.publishedAt||''));
 }
 
-const collectionIllustrations = {
-  news: 'assets/articles/ximena-santaolalla.webp',
-  activism: 'assets/articles/early-literacy.webp'
+const collectionPhotos = {
+  news: 'assets/articles/fil-guadalajara-entrance-2024.webp',
+  activism: 'assets/articles/mexico-library-fondo-mexico.webp'
+};
+const photoCredits = {
+  'assets/articles/fil-guadalajara-2024.webp': {
+    caption: 'Guadalajara International Book Fair, 2024',
+    author: 'Christian Cariño',
+    source: 'https://commons.wikimedia.org/wiki/File:FIL_Guadalajara_2024.jpg',
+    license: 'CC BY 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by/4.0/'
+  },
+  'assets/articles/fil-guadalajara-entrance-2024.webp': {
+    caption: 'Guadalajara International Book Fair entrance, 2024',
+    author: 'Freddy eduardo',
+    source: 'https://commons.wikimedia.org/wiki/File:Entrada_a_la_FIL_Guadalajara_2024.jpg',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  },
+  'assets/articles/acuexcomatl-reading-room.webp': {
+    caption: 'Children’s reading room at Acuexcomatl, Mexico City, 2015',
+    author: 'Celinebj',
+    source: 'https://commons.wikimedia.org/wiki/File:Children%27s_reading_room_02.jpg',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  },
+  'assets/articles/mexico-library-fondo-mexico.webp': {
+    caption: 'Biblioteca México reading room, 2024',
+    author: 'ProtoplasmaKid',
+    source: 'https://commons.wikimedia.org/wiki/File:Fondo_M%C3%A9xico_de_la_Biblioteca_M%C3%A9xico_Jos%C3%A9_Vasconcelos_01.jpg',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  }
 };
 
 function articleImage(article, image, featured = false) {
-  return `<a class="${featured ? 'feature-image' : 'preview-image'}" href="${article.url}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="${image}" alt="" ${featured ? 'fetchpriority="high"' : 'loading="lazy"'}></a>`;
+  const photo = `<a class="${featured ? 'feature-image' : 'preview-image'}" href="${article.url}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="${image}" alt="" ${featured ? 'fetchpriority="high"' : 'loading="lazy"'}></a>`;
+  const credit = photoCredits[image];
+  const caption = credit ? `<figcaption class="photo-credit">${credit.caption} · <a href="${credit.source}">${credit.author}</a> · <a href="${credit.licenseUrl}">${credit.license}</a> · cropped</figcaption>` : '';
+  return `<figure class="article-media">${photo}${caption}</figure>`;
 }
 
 function renderReadingCollection(section){
   const collection=readingCollections[section];
-  return `<section class="reading-collection reading-collection-${section}"><div class="page-intro"><h1>${collection.heading}</h1></div><div class="reading-grid">${collection.articles.map(article=>`<article class="reading-card">${articleImage(article, article.image ?? collectionIllustrations[section])}<span class="eyebrow">${article.type}</span><h2><a href="${article.url}" target="_blank" rel="noopener noreferrer">${article.title}</a></h2><p class="reading-source">${article.source} · ${article.language}<br>${article.date}</p><p>${article.summary}</p><a class="text-link" href="${article.url}" target="_blank" rel="noopener noreferrer" aria-label="Read ${article.title} at ${article.source}">Read at ${article.source} ↗</a></article>`).join('')}</div></section>`;
+  return `<section class="reading-collection reading-collection-${section}"><div class="page-intro"><h1>${collection.heading}</h1></div><div class="reading-grid">${collection.articles.map(article=>`<article class="reading-card">${articleImage(article, article.image ?? collectionPhotos[section])}<span class="eyebrow">${article.type}</span><h2><a href="${article.url}" target="_blank" rel="noopener noreferrer">${article.title}</a></h2><p class="reading-source">${article.source} · ${article.language}<br>${article.date}</p>${article.summary ? `<p>${article.summary}</p>` : ''}<a class="text-link" href="${article.url}" target="_blank" rel="noopener noreferrer" aria-label="Read ${article.title} at ${article.source}">Read at ${article.source} ↗</a></article>`).join('')}</div></section>`;
 }
 
 function homeArticlePreview(article, section){
-  return `<article class="home-article">${articleImage(article, article.image ?? collectionIllustrations[section])}<a class="eyebrow" href="#${section}">${section==='news'?'NEWS':'LITERACY'} · ${article.type}</a><h3><a href="${article.url}" target="_blank" rel="noopener noreferrer">${article.title}</a></h3><p>${article.summary}</p><p class="preview-source">${article.source}<br>${article.date} · ${article.language}</p><a class="text-link" href="${article.url}" target="_blank" rel="noopener noreferrer">Read the article ↗</a></article>`;
+  return `<article class="home-article">${articleImage(article, article.image ?? collectionPhotos[section])}<a class="eyebrow" href="#${section}">${section==='news'?'NEWS':'LITERACY'} · ${article.type}</a><h3><a href="${article.url}" target="_blank" rel="noopener noreferrer">${article.title}</a></h3>${article.summary ? `<p>${article.summary}</p>` : ''}<p class="preview-source">${article.source}<br>${article.date} · ${article.language}</p><a class="text-link" href="${article.url}" target="_blank" rel="noopener noreferrer">Read the article ↗</a></article>`;
 }
 function renderHome(){
   const news=readingCollections.news.articles;
   const activism=readingCollections.activism.articles;
-  const featured=news.find(article=>article.homeHeadline) ?? news[0];
-  return `<section class="home-feature" aria-labelledby="home-feature-title">${articleImage(featured, featured.image ?? collectionIllustrations.news, true)}<div class="feature-story"><a class="eyebrow" href="#news">NEWS · ${featured.type}</a><h1 id="home-feature-title"><a href="${featured.url}" target="_blank" rel="noopener noreferrer">${featured.homeHeadline ?? featured.title}</a></h1><p>${featured.summary}</p><p class="preview-source">${featured.source} · ${featured.date}</p><a class="text-link" href="${featured.url}" target="_blank" rel="noopener noreferrer">Read the article ↗</a></div></section><section class="home-reading"><div class="section-head"><h2>Books, voices & the literary world</h2><a href="#news">All news ↗</a></div><div class="home-news-layout">${news.filter(article=>article!==featured).slice(0,4).map(article=>homeArticlePreview(article,'news')).join('')}</div></section><section class="home-reading"><div class="section-head"><h2>The right to read</h2><a href="#activism">More literacy ↗</a></div><div class="home-activism-layout">${activism.slice(0,4).map(article=>homeArticlePreview(article,'activism')).join('')}</div></section>`;
+  const featured=news.find(article=>article.featured) ?? news[0];
+  return `<section class="home-feature" aria-labelledby="home-feature-title">${articleImage(featured, featured.image ?? collectionPhotos.news, true)}<div class="feature-story"><a class="eyebrow" href="#news">NEWS · ${featured.type}</a><h1 id="home-feature-title"><a href="${featured.url}" target="_blank" rel="noopener noreferrer">${featured.title}</a></h1>${featured.summary ? `<p>${featured.summary}</p>` : ''}<p class="preview-source">${featured.source} · ${featured.date}</p><a class="text-link" href="${featured.url}" target="_blank" rel="noopener noreferrer">Read the article ↗</a></div></section><section class="home-reading"><div class="section-head"><h2>Books, voices & the literary world</h2><a href="#news">All news ↗</a></div><div class="home-news-layout">${news.filter(article=>article!==featured).slice(0,4).map(article=>homeArticlePreview(article,'news')).join('')}</div></section><section class="home-reading"><div class="section-head"><h2>The right to read</h2><a href="#activism">More literacy ↗</a></div><div class="home-activism-layout">${activism.slice(0,4).map(article=>homeArticlePreview(article,'activism')).join('')}</div></section>`;
 }
