@@ -79,7 +79,10 @@ main > .intro-line { display: none; }
   flex-wrap: wrap;
   gap: 10px 18px;
 }
-.newsletter-links a, #club-signup .privacy-link { text-decoration: underline; }
+.newsletter-links a { text-decoration: underline; }
+#club-signup .form-status:empty { display: none; }
+#club-signup .signup { margin-bottom: 16px; }
+#club-signup button[type="submit"]:disabled { opacity: .65; cursor: wait; }
 
 /* A quieter editorial layout with generous whitespace. */
 header {

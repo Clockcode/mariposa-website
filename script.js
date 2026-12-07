@@ -3,9 +3,10 @@ const art={books:'<div class="card-art book-scene"><div class="book"><small>THE 
 const stories=[{id:'slow-sunday',category:'recs',tag:'THE READING LIST',title:'For a Sunday with nowhere to be',desc:'Three invitations to slow down, look closer, and stay a little longer.',art:'books',time:'4 MIN READ'},{id:'reading-ritual',category:'blog',tag:'READING LIFE',title:'The small joy of a reading ritual',desc:'A favourite chair. A quiet corner. A few pages that belong only to you.',art:'ritual',time:'3 MIN READ'},{id:'our-beginning',category:'blog',tag:'FROM MARIPOSA',title:'Every good story starts with a little curiosity',desc:'A note on what we’re making, and why there’s a place here for you.',art:'quote',time:'2 MIN READ'}];
 const card=s=>`<a class="card" href="#article/${s.id}">${art[s.art]}<span class="eyebrow">${s.tag}</span><h3>${s.title}</h3><p>${s.desc}</p><span class="meta">MARIPOSA NOTES · ${s.time}</span></a>`;
 const bookClubEmail = 'bruna@brunaporto.com';
-const bookClubSubject = encodeURIComponent('Mariposa Book Club waitlist');
+const bookClubSubject = 'Mariposa Book Club waitlist';
+const bookClubFormKey = 'cc674ea1-644a-4e7f-86d1-7a6ee168d5bf';
 const bookClubMessage = encodeURIComponent('Hi Bruna, please add this email address to the Mariposa Book Club waitlist. Thank you!');
-const bookClubSignupLink = `mailto:${bookClubEmail}?subject=${bookClubSubject}&body=${bookClubMessage}`;
+const bookClubSignupLink = `mailto:${bookClubEmail}?subject=${encodeURIComponent(bookClubSubject)}&body=${bookClubMessage}`;
 const club=()=>`<section class="club-teaser"><div class="club-art">A book.<br>A conversation.<br>A beginning.</div><div class="club-copy"><span class="eyebrow">THE MARIPOSA BOOK CLUB · COMING SOON</span><h2>Some stories are<br>better shared.</h2><p>A space to read together, exchange perspectives, and find connection between the pages. Our next chapter is on its way.</p><a class="text-link" href="#club">Be part of the first chapter ↗</a></div></section>`;
 function render(){const route=location.hash.slice(1)||'home';document.querySelectorAll('nav[aria-label="Main navigation"] a').forEach(a=>a.classList.toggle('active',a.hash==='#'+route.split('/')[0]));let title='Home';
 if(route==='home'){main.innerHTML=renderHome();}
@@ -51,20 +52,72 @@ else if(route==='tools'){title='Tools';main.innerHTML=renderWritingTools();}
 else if(route==='oruguita'){title='The Oruguitas Project';main.innerHTML=`<section class="oruguita-coming-soon"><h1>The Oruguitas Project.<br>In the making.</h1></section>`;}
 else if(route==='club'){title='Book club';main.innerHTML=`<section class="club-coming-soon"><h1>Coming soon.</h1><button class="outline" data-club-signup>Join the waitlist ↗</button></section>`;}
 else if(route.startsWith('article/')){const s=stories.find(s=>s.id===route.split('/')[1]);if(!s){location.hash='blog';return;}title=s.title;const body=s.id==='slow-sunday'?`<p>Some days ask for a book that lets you linger. These three reads offer very different paths into a quieter afternoon.</p><h2>For noticing the everyday</h2><p><em>The Book of Delights</em> by Ross Gay makes room for small observations and the pleasures of paying attention. Read an essay, take a walk, and see what you notice.</p><h2>For a life among books</h2><p><em>84, Charing Cross Road</em> by Helene Hanff follows a correspondence between a New York reader and a London bookseller. A lovely invitation to think about the friendships books can make possible.</p><h2>For somewhere to wander</h2><p><em>The Summer Book</em> by Tove Jansson brings a grandmother and granddaughter together on a small Finnish island. Give its unhurried chapters a little room to breathe.</p><p>Choose the one that speaks to you. There’s no reading deadline here.</p>`:s.id==='reading-ritual'?`<p>A reading ritual doesn’t need to be elaborate. Sometimes it is simply a way to tell yourself: this little piece of the day is mine.</p><h2>Start with a moment you already have.</h2><p>The first sip of morning coffee. The journey home. Ten minutes before the lights go out. Find a pocket of time that fits your life, then keep a book within reach.</p><h2>Let the small things count.</h2><p>A page is still a page. There’s no need to turn a pleasure into a target. Read slowly, skip back, or sit for a moment with a sentence you love.</p><h2>Make a little room for curiosity.</h2><p>Keep a note of the ideas you want to follow, the lines that stop you, and the book a friend mentioned. Let your next read begin with a question.</p>`:`<p>Mariposa begins with the pleasure of finding a book that feels as though it has been waiting for you.</p><p>We’re making a space for those discoveries: thoughtful reading lists, notes on a reading life, news from the literary world, and eventually, a book club to bring us together.</p><h2>A place for your next chapter.</h2><p>You don’t need a perfect reading habit or a shelf full of classics to belong here. Bring the book you love, the question you’re carrying, or simply your curiosity.</p><p>We’re glad you’re here at the beginning.</p>`;main.innerHTML=`<article class="article"><a class="text-link" href="#${s.category}">← Back to ${s.category==='recs'?'recommendations':'the blog'}</a><p class="draft-note">Sample article · Draft content for the website template</p><span class="eyebrow">${s.tag}</span><h1>${s.title}</h1><p class="meta">MARIPOSA NOTES · ${s.time}</p>${art[s.art]}${body}<button class="outline" data-newsletter>More stories in your inbox ↗</button></article>`;}
-else if(route==='privacy'){title='Privacy & sign-ups';main.innerHTML=`<article class="article"><h1>Privacy &amp; sign-ups.</h1><h2>Newsletter</h2><p>Substack manages Mariposa’s newsletter. When you subscribe, Substack collects your email address. You can unsubscribe using the link in any newsletter email.</p><h2>Book club waitlist</h2><p>When you email the waitlist, Mariposa uses your email address to contact you about the book club. To leave the waitlist, email <a href="mailto:${bookClubEmail}">${bookClubEmail}</a>.</p><p>A session-only browser setting remembers whether the newsletter invitation has appeared. Some resources load from Substack, Google Fonts and Unsplash.</p></article>`;}
+else if(route==='privacy'){title='Privacy & sign-ups';main.innerHTML=`<article class="article"><h1>Privacy &amp; sign-ups.</h1><h2>Newsletter</h2><p>Substack manages Mariposa’s newsletter. When you subscribe, Substack collects your email address. You can unsubscribe using the link in any newsletter email.</p><h2>Book club waitlist</h2><p>When you use the form, Web3Forms processes and stores your submission and emails it to Mariposa. Mariposa uses it to contact you about the book club. To leave the waitlist, email <a href="mailto:${bookClubEmail}">${bookClubEmail}</a>.</p><p>A session-only browser setting remembers whether the newsletter invitation has appeared. Some resources load from Substack, Google Fonts and Unsplash.</p></article>`;}
 else{location.hash='home';return;}document.title=title+' — Mariposa Books';window.scrollTo(0,0);}
 const modal=document.querySelector('#newsletter');let lastFocus;
 const clubModal=document.createElement('dialog');
 clubModal.id='club-signup';
 clubModal.setAttribute('aria-labelledby','club-signup-title');
-clubModal.innerHTML=`<button class="close" aria-label="Close book club sign-up">×</button><h2 id="club-signup-title">Join the Mariposa book club</h2><p>Send us an email to join the waitlist and hear when the club opens.</p><a class="text-link" href="${bookClubSignupLink}">Email Bruna to join the waitlist</a><p><a class="privacy-link" href="#privacy">Privacy &amp; sign-ups</a></p>`;
+clubModal.innerHTML = `
+  <button class="close" aria-label="Close book club sign-up">×</button>
+  <h2 id="club-signup-title">Join the Mariposa book club</h2>
+  <p>Get an email when the book club opens.</p>
+  <form class="signup" action="https://api.web3forms.com/submit" method="post" aria-describedby="club-signup-status">
+    <input type="hidden" name="access_key" value="${bookClubFormKey}">
+    <input type="hidden" name="subject" value="${bookClubSubject}">
+    <input type="hidden" name="from_name" value="Mariposa Books">
+    <input type="checkbox" name="botcheck" hidden>
+    <label for="club-email">Email address</label>
+    <div class="input-row">
+      <input id="club-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+      <button type="submit">Join the waitlist</button>
+    </div>
+    <p id="club-signup-status" class="form-status" role="status" aria-live="polite"></p>
+  </form>
+  <div class="newsletter-links">
+    <a href="${bookClubSignupLink}">Join by email</a>
+    <a class="privacy-link" href="#privacy">Privacy &amp; sign-ups</a>
+  </div>`;
 document.body.append(clubModal);
+
+const clubForm = clubModal.querySelector('form');
+const clubSubmit = clubForm.querySelector('button[type="submit"]');
+const clubStatus = clubForm.querySelector('#club-signup-status');
+
+clubForm.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (clubSubmit.disabled) return;
+
+  const data = Object.fromEntries(new FormData(clubForm));
+  clubSubmit.disabled = true;
+  clubForm.elements.email.readOnly = true;
+  clubStatus.textContent = 'Sending your waitlist request…';
+
+  try {
+    const response = await fetch(clubForm.action, {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json', Accept: 'application/json'},
+      body: JSON.stringify(data),
+      signal: AbortSignal.timeout(15000)
+    });
+    const result = await response.json();
+    if (!response.ok || result.success !== true) throw new Error('Waitlist submission failed');
+
+    clubStatus.textContent = 'Thanks! We received your waitlist request.';
+    clubForm.reset();
+  } catch {
+    clubStatus.textContent = 'We couldn’t confirm your request. Try again or use “Join by email” below.';
+  } finally {
+    clubSubmit.disabled = false;
+    clubForm.elements.email.readOnly = false;
+  }
+});
 let clubTrigger;
 document.addEventListener('click',e=>{
   const trigger=e.target.closest('[data-club-signup]');
   if(trigger){if(modal.open)modal.close();clubTrigger=trigger;clubModal.showModal();}
   if(e.target.closest('#club-signup .close')||e.target===clubModal)clubModal.close();
-  if(e.target.closest('#club-signup a'))clubModal.close();
+  if(e.target.closest('#club-signup .privacy-link'))clubModal.close();
 });
 clubModal.addEventListener('close',()=>clubTrigger?.focus());
 function openNewsletter(){if(modal.open||clubModal.open)return;lastFocus=document.activeElement;modal.showModal();try{sessionStorage.setItem('mariposa-invited','yes')}catch{}}
